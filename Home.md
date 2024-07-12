@@ -4,8 +4,8 @@ Bem-vindo ao beepage! Este Wiki contém toda a documentação necessária para e
 
 ## Índice
 
-- [Instalação](https://github.com/seu-usuario/beepage/wiki/Instalação)
-- [Uso](https://github.com/seu-usuario/beepage/wiki/Uso)
-- [Contribuição](https://github.com/seu-usuario/beepage/wiki/Contribuição)
-- [Estrutura do Projeto](https://github.com/seu-usuario/beepage/wiki/Estrutura-do-Projeto)
-- [API Documentation](https://github.com/seu-usuario/beepage/wiki/API-Documentation)
+- [Instalação](https://github.com/phas97/beepage/wiki/Instalação)
+- [Uso](https://github.com/phas97/beepage/wiki/Uso)
+- [Contribuição](https://github.com/phas97/beepage/wiki/Contribuição)
+- [Estrutura do Projeto](https://github.com/phas97/beepage/wiki/Estrutura-do-Projeto)
+- [API Documentation](https://github.com/phas97/beepage/wiki/API-Documentation)
