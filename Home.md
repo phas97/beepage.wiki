@@ -8,4 +8,4 @@ Bem-vindo ao beepage! Este Wiki contém toda a documentação necessária para e
 - [Uso](https://github.com/seu-usuario/beepage/wiki/Uso)
 - [Contribuição](https://github.com/seu-usuario/beepage/wiki/Contribuição)
 - [Estrutura do Projeto](https://github.com/seu-usuario/beepage/wiki/Estrutura-do-Projeto)
-- 
+- [API Documentation](https://github.com/seu-usuario/beepage/wiki/API-Documentation)
